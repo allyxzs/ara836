@@ -1,0 +1,8 @@
+{
+  "nome": "Kit da Padaria",
+  "traco": 1.8,
+  "forma": "circulo",
+  "padding": 2,
+  "cor": "#7c3f16",
+  "icones": ["casa", "sol", "coracao", "folha", "sino", "camera", "livro", "relogio"]
+}
